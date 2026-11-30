@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222;
+}
+header {
+    background-color: #2e4468;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav { margin-top: 15px; }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+nav a:hover { text-decoration: underline; }
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 5px;
+}
+h2 { color: #285259; }
+input, select {
+    padding: 10px;
+    margin: 8px 5px 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    background-color: #283259;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover { background-color: #19363d; }
+.book {
+    background-color: #f0f5f1;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 4px;
+}
+.book button { margin-left: 10px; }
+label { display: block; margin-top: 10px; }
+#issueForm select, #issueForm input {
+    display: block;
+    width: 250px;
+    max-width: 90%;
+}
+footer {
+    background-color: #285559;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+@media (max-width: 600px) {
+    nav a { display: inline-block; margin: 6px; }
+    section { width: 90%; padding: 15px; }
+    input, select { max-width: 95%; }
+}

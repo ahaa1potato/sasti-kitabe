@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kitabe Sasti Wali</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Sasti Kitabe</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#issue">Issue Book</a>
+        <a href="#mybooks">My Books</a>
+        <a href="#new">New Arrivals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<section id="home">
+    <h2>Welcome to Sasti Kitabe</h2>
+    <p>Find and issue your favourite books easily.</p>
+</section>
+<section id="catalogue">
+    <h2>Book Catalogue</h2>
+    <input type="text" id="search" placeholder="Search by title or author">
+    <select id="genre">
+        <option value="All">All Genres</option>
+        <option value="Thriller">Thriller</option>
+        <option value="Science">Science</option>
+        <option value="History">History</option>
+        <option value="Biography">Biography</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Dark Romance">Dark Romance</option>
+    </select>
+    <div id="bookList"></div>
+</section>
+<section id="details">
+    <h2>Book Details</h2>
+    <p id="bookDetails">Select a book from the catalogue to see its details.</p>
+    <p id="bookRating"></p>
+</section>
+<section id="issue">
+    <h2>Issue a Book</h2>
+    <form id="issueForm">
+        <label>Book Name:</label>
+        <select id="issueBook" required></select>
+        <label>Issue Date:</label>
+        <input type="date" id="issueDate" required>
+        <label>Due Date:</label>
+        <input type="date" id="dueDate" required>
+        <button type="submit">Issue Book</button>
+    </form>
+    <p id="message"></p>
+</section>
+<section id="mybooks">
+    <h2>My Books</h2>
+    <div id="myBookList">No books issued yet.</div>
+</section>
+<section id="fine">
+    <h2>Late Fine Calculator</h2>
+    <label>Due Date:</label>
+    <input type="date" id="fineDue">
+    <label>Return Date:</label>
+    <input type="date" id="returnDate">
+    <button onclick="calculateFine()">Calculate Fine</button>
+    <p id="fineResult">Fine: ₹0</p>
+    <p>Fine is ₹5 per late day.</p>
+</section>
+<section id="new">
+    <h2>New Arrivals</h2>
+    <p>Dead Girls Don't Talk, How To Kill Men And Get Away With It and The Silent Patient are our latest books.</p>
+</section>
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: peppapig@oink.com</p>
+</section>
+<footer><p>Sasti Kitabe</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
